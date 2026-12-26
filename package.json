@@ -14,29 +14,29 @@
     "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\" && exit 1"
   },
   "dependencies": {
-    "babel-plugin-styled-components": "^2.1.4",
-    "bootstrap": "^5.3.8",
+    "babel-plugin-styled-components": "^2.4.0",
+    "bootstrap": "^5.3.9",
     "dotenv": "^17.4.2",
-    "gatsby": "^5.16.1",
+    "gatsby": "^5.16.2",
     "gatsby-background-image": "^1.6.0",
     "gatsby-image": "^3.11.0",
     "gatsby-plugin-playground": "^1.0.6",
-    "gatsby-plugin-sass": "^6.16.0",
-    "gatsby-plugin-sharp": "^5.16.0",
-    "gatsby-plugin-styled-components": "^6.16.0",
+    "gatsby-plugin-sass": "^6.16.1",
+    "gatsby-plugin-sharp": "^5.16.1",
+    "gatsby-plugin-styled-components": "^6.16.1",
     "gatsby-plugin-transition-link": "^1.20.5",
-    "gatsby-source-contentful": "^8.17.0",
+    "gatsby-source-contentful": "^8.17.1",
     "gatsby-source-filesystem": "^5.16.0",
-    "gatsby-transformer-sharp": "^5.16.0",
-    "gsap": "^3.15.0",
+    "gatsby-transformer-sharp": "^5.16.1",
+    "gsap": "^3.15.1",
     "node-sass": "^9.0.0",
-    "react": "^19.2.5",
-    "react-dom": "^19.2.5",
-    "react-icons": "^5.6.0",
-    "styled-components": "^6.4.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-icons": "^5.7.0",
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
-    "prettier": "^3.8.3"
+    "prettier": "^3.10.3"
   },
   "repository": {
     "type": "git",
